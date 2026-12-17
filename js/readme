@@ -1,0 +1,17 @@
+# Agenda de Estudos
+
+**Aluno:** Marcus Vinicius Lacerda Vicente da Silva  
+
+## Como abrir
+Abra o arquivo `index.html` no navegador (precisa de internet por causa do Bootstrap via CDN).
+
+## O que funciona
+- Cadastro com validação e aviso de sucesso
+- Cards com concluir, reabrir e excluir (com confirmação)
+- Busca por texto junto com filtro por prioridade
+- Contadores de total, pendentes e concluídas
+
+## O que não funcionou
+(Preencha depois de testar.)
+
+Os dados não são salvos: ao atualizar a página, tudo volta ao início.
